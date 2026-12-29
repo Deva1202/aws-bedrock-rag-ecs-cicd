@@ -350,7 +350,12 @@ resource "aws_iam_role" "github_actions" {
       Action    = "sts:AssumeRoleWithWebIdentity"
       Condition = {
         StringEquals = { "token.actions.githubusercontent.com:aud" = "sts.amazonaws.com" }
-        StringLike   = { "token.actions.githubusercontent.com:sub" = "repo:Deva1202/*" }
+        StringLike = {
+          "token.actions.githubusercontent.com:sub" = [
+            "repo:Deva1202/aws-bedrock-rag-ecs-cicd:*",
+            "repo:Deva1202@114003915/aws-bedrock-rag-ecs-cicd*"
+          ]
+        }
       }
     }]
   })
