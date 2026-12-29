@@ -15,3 +15,8 @@ output "ecs_cluster_name" {
 output "ecs_service_name" {
   value = aws_ecs_service.rag_service.name
 }
+
+output "github_actions_role_arn" {
+  description = "Add this ARN as AWS_GITHUB_ACTIONS_ROLE_ARN secret in GitHub"
+  value       = aws_iam_role.github_actions.arn
+}

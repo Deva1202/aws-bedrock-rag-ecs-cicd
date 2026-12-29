@@ -13,5 +13,5 @@ variable "project_name" {
 variable "container_image" {
   description = "ECR image URI (updated automatically by GitHub Actions CI/CD)"
   type        = string
-  default     = "public.ecr.aws/docker/library/python:3.12-slim"
+  default     = "682426607174.dkr.ecr.eu-west-1.amazonaws.com/rag-chatbot:latest"
 }
