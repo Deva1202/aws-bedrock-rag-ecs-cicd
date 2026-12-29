@@ -1,7 +1,7 @@
 variable "aws_region" {
   description = "AWS Region for ECS Fargate, ECR, and Bedrock"
   type        = string
-  default     = "us-east-1"
+  default     = "eu-west-1"
 }
 
 variable "project_name" {

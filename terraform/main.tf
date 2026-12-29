@@ -288,7 +288,7 @@ resource "aws_ecs_task_definition" "rag_task" {
     environment = [
       { name = "AWS_REGION", value = var.aws_region },
       { name = "TITAN_EMBED_MODEL_ID", value = "amazon.titan-embed-text-v2:0" },
-      { name = "CLAUDE_MODEL_ID", value = "us.anthropic.claude-haiku-4-5-20251001-v1:0" }
+      { name = "CLAUDE_MODEL_ID", value = "eu.anthropic.claude-haiku-4-5-20251001-v1:0" }
     ]
     logConfiguration = {
       logDriver = "awslogs"
